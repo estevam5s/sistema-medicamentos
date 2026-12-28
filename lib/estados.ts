@@ -1,0 +1,32 @@
+export type Estado = { uf: string; nome: string; saude: string; defensoria: string; mp: string };
+const d = (uf: string, nome: string, saude: string, defensoria: string, mp: string): Estado => ({ uf, nome, saude, defensoria, mp });
+// Endereços abertos um a um em 28/12/2026.
+export const ESTADOS: Estado[] = [
+  d("AC","Acre","https://saude.ac.gov.br","https://defensoria.ac.def.br","https://www.mpac.mp.br"),
+  d("AL","Alagoas","https://www.saude.al.gov.br","https://defensoria.al.def.br","https://www.mpal.mp.br"),
+  d("AP","Amapá","https://saude.portal.ap.gov.br","https://defensoria.ap.def.br","https://www.mpap.mp.br"),
+  d("AM","Amazonas","https://www.saude.am.gov.br","https://defensoria.am.def.br","https://www.mpam.mp.br"),
+  d("BA","Bahia","https://www.ba.gov.br/saude/","https://www.defensoria.ba.def.br","https://www.mpba.mp.br"),
+  d("CE","Ceará","https://www.ce.gov.br/saude/","https://www.defensoria.ce.def.br","https://mpce.mp.br"),
+  d("DF","Distrito Federal","https://www.saude.df.gov.br","https://www.defensoria.df.gov.br","https://www.mpdft.mp.br/portal/"),
+  d("ES","Espírito Santo","https://saude.es.gov.br","https://www.defensoria.es.def.br","https://mpes.mp.br"),
+  d("GO","Goiás","https://goias.gov.br/saude/","https://www.defensoria.go.def.br","https://www.mpgo.mp.br/portal/"),
+  d("MA","Maranhão","https://www.saude.ma.gov.br","https://www.defensoria.ma.def.br","https://www.mpma.mp.br"),
+  d("MT","Mato Grosso","https://www.saude.mt.gov.br","https://www.defensoria.mt.def.br","https://www.mpmt.mp.br"),
+  d("MS","Mato Grosso do Sul","https://www.saude.ms.gov.br","https://www.defensoria.ms.def.br","https://www.mpms.mp.br"),
+  d("MG","Minas Gerais","https://www.saude.mg.gov.br","https://defensoria.mg.def.br","https://www.mpmg.mp.br/portal/"),
+  d("PA","Pará","https://www.saude.pa.gov.br","https://www.defensoria.pa.def.br","https://www2.mppa.mp.br"),
+  d("PB","Paraíba","https://paraiba.pb.gov.br","https://defensoria.pb.def.br","https://www.mppb.mp.br"),
+  d("PR","Paraná","https://www.saude.pr.gov.br","https://www.defensoriapublica.pr.def.br","https://mppr.mp.br"),
+  d("PE","Pernambuco","https://portal.saude.pe.gov.br","https://www.defensoria.pe.def.br","https://www.mppe.mp.br"),
+  d("PI","Piauí","https://portal.pi.gov.br/sesapi/","https://www.defensoria.pi.def.br","https://www.mppi.mp.br/internet/"),
+  d("RJ","Rio de Janeiro","https://www.saude.rj.gov.br","https://www.defensoria.rj.def.br","https://www.mprj.mp.br"),
+  d("RN","Rio Grande do Norte","https://www.saude.rn.gov.br","https://www.defensoria.rn.def.br","https://www.mprn.mp.br"),
+  d("RS","Rio Grande do Sul","https://www.saude.rs.gov.br","https://www.defensoria.rs.def.br","https://www.mprs.mp.br"),
+  d("RO","Rondônia","https://rondonia.ro.gov.br","https://www.defensoria.ro.def.br","https://www.mpro.mp.br"),
+  d("RR","Roraima","https://saude.rr.gov.br","https://defensoria.rr.def.br","https://www.mprr.mp.br"),
+  d("SC","Santa Catarina","https://www.saude.sc.gov.br","https://defensoria.sc.def.br","https://www.mpsc.mp.br"),
+  d("SP","São Paulo","https://www.saude.sp.gov.br","https://www.defensoria.sp.def.br","https://www.mpsp.mp.br"),
+  d("SE","Sergipe","https://www.saude.se.gov.br","https://www.defensoria.se.def.br","https://www.mpse.mp.br"),
+  d("TO","Tocantins","https://www.to.gov.br/saude","https://www.defensoria.to.def.br","https://www.mpto.mp.br"),
+];
