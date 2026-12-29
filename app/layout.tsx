@@ -13,5 +13,5 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = { themeColor: "#00584a" };
 export default function L({ children }: { children: React.ReactNode }) {
-  return <html lang="pt-BR"><body><Abertura /><a className="pula" href="#conteudo">Ir para o conteúdo</a><Topo /><main id="conteudo">{children}</main><Rodape /></body></html>;
+  return <html lang="pt-BR"><body><Abertura /><script src="/topo.js" defer /><a className="pula" href="#conteudo">Ir para o conteúdo</a><Topo /><main id="conteudo">{children}</main><Rodape /></body></html>;
 }
