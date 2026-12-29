@@ -5,7 +5,7 @@
 
 **O caminho até o seu remédio, pelo SUS, pelo Farmácia Popular ou pelo plano.**
 
-🔗 [sistema-medicamentos-sigma.vercel.app](https://sistema-medicamentos-sigma.vercel.app)
+🔗 [medicamentos.ltdestacio.com.br](https://medicamentos.ltdestacio.com.br)
 </div>
 
 ## O que faz

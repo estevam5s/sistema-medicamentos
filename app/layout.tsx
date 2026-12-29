@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Topo } from "@/components/topo";
 import { Rodape } from "@/components/blocos";
-export const SITE = "https://sistema-medicamentos-sigma.vercel.app";
+export const SITE = "https://medicamentos.ltdestacio.com.br";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { default: "Acesso a Medicamentos: o caminho até o seu remédio", template: "%s | Acesso a Medicamentos" },
