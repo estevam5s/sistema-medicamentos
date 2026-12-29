@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Topo } from "@/components/topo";
 import { Rodape } from "@/components/blocos";
-import Abertura from "@/components/abertura";
+import Abertura from "@/components/abertura"; import ChatSistema from "@/components/chat-sistema";
 export const SITE = "https://medicamentos.ltdestacio.com.br";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -13,5 +13,5 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = { themeColor: "#00584a" };
 export default function L({ children }: { children: React.ReactNode }) {
-  return <html lang="pt-BR"><body><Abertura /><script src="/topo.js" defer /><a className="pula" href="#conteudo">Ir para o conteúdo</a><Topo /><main id="conteudo">{children}</main><Rodape /></body></html>;
+  return <html lang="pt-BR"><body><Abertura /><ChatSistema /><script src="/topo.js" defer /><a className="pula" href="#conteudo">Ir para o conteúdo</a><Topo /><main id="conteudo">{children}</main><Rodape /></body></html>;
 }
